@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para mi blanquita 💖</title>
+<style>
+body {
+background: linear-gradient(#fdeff5, #ffffff);
+font-family: Arial, sans-serif;
+text-align: center;
+padding: 30px;
+margin: 0;
+overflow-y: auto;
+}
+
+h1 {
+color: #c94f7c;
+font-size: 26px;
+margin-bottom: 15px;
+}
+
+p {
+color: #7a3b55;
+font-size: 16px;
+margin: 10px auto;
+max-width: 700px;
+line-height: 1.6;
+background-color: rgba(255,255,255,0.75);
+padding: 10px;
+border-radius: 12px;
+}
+
+h2 {
+color: #b23a6f;
+font-size: 22px;
+margin-top: 25px;
+}
+
+button {
+font-size: 20px;
+padding: 12px 26px;
+margin: 20px;
+border: none;
+border-radius: 16px;
+cursor: pointer;
+}
+
+#si {
+background-color: #ff8fbf;
+color: white;
+}
+
+#no {
+background-color: #ffe3ef;
+color: #7a3b55;
+}
+
+.decor {
+position: fixed;
+font-size: 18px;
+opacity: 0.4;
+pointer-events: none;
+}
+
+img.final {
+width: 90%;
+max-width: 350px;
+border-radius: 20px;
+margin-top: 20px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+
+<!-- Música romántica suave -->
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/10/26/audio_48e8d5b9d2.mp3" type="audio/mpeg">
+</audio>
+
+<h1>Mi blanquita ☁️💖</h1>
+
+<p>
+Mi blanquita, eres lo mejor que me pudo pasar en esta vida,
+te doy gracias por ser tan especial, por ser tan linda,
+por cuidarme y amarme siempre.
+</p>
+
+<p>
+Gracias por brindarme de tu tiempo sin importar nada,
+gracias por estar para mí en todo momento
+y recuerda que te amo como a nadie en este mundo.
+</p>
+
+<p>
+Eres mi mundo entero, eres la felicidad de mis días,
+la luz que ilumina mi camino y siempre lo serás.
+</p>
+
+<p>
+Te amé ayer, te amo hoy
+y te amaré por toda la eternidad… 💞
+</p>
+
+<h2>¿Quieres ser mi San Valentín? 💘</h2>
+
+<button id="si" onclick="acepta()">Sí 💖</button>
+<button id="no" onclick="rechaza()">No 😌</button>
+
+<script>
+function acepta() {
+document.body.innerHTML = `
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/10/26/audio_48e8d5b9d2.mp3" type="audio/mpeg">
+</audio>
+
+<h1>Te amo mi blanquita 💖</h1>
+<p>Eres mi mundo entero</p>
+<p>Hoy, mañana y siempre 🥹❤️</p>
+<img src="foto_final.jpg" class="final" alt="Nosotros">
+`;
+}
+
+function rechaza() {
+document.body.innerHTML = `
+<h1>💞</h1>
+<p>Está bien, mi blanquita ☁️</p>
+<p>Pero nunca olvides</p>
+<p>que te amo con todo mi corazón 💖</p>
+`;
+}
+
+const decoraciones = ["❤", "💖", "☁️", "💕"];
+
+for (let i = 0; i < 30; i++) {
+const d = document.createElement("div");
+d.className = "decor";
+d.innerHTML = decoraciones[Math.floor(Math.random() * decoraciones.length)];
+d.style.left = Math.random() * 100 + "vw";
+d.style.top = Math.random() * 100 + "vh";
+document.body.appendChild(d);
+}
+</script>
+
+</body>
+</html>
